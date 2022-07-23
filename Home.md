@@ -1,4 +1,5 @@
-# Welcome to the Download Manager wiki!
+# Download Manager Wiki
+Welcome to the Download Manager wiki!
 
 Here you will find all of the information about Download Manager and its UI.
 
