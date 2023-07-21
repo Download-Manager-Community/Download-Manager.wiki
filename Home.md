@@ -8,4 +8,4 @@ _**This wiki is under construction! It will be updated as regularly as possible.
 ## Contents
 * [Download Manager Wiki Home](#)
   * [Installer](https://github.com/Download-Manager-Community/Download-Manager/wiki/Installler)
-  * [Main Window](https://github.com/Download-Manager-Community/Download-Manager/wiki/Main-Window)
+  * [Main Application](https://github.com/Download-Manager-Community/Download-Manager/wiki/Main-Window)
